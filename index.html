@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academic Profile | Your Name</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --text: #1a1a1a;
+        --text-muted: #666666;
+        --accent: #2563eb;
+        --sidebar-bg: #f8fafc;
+        --border: #eef2f6;
+        --font-main: "Inter", sans-serif;
+        --font-headings: "Outfit", sans-serif;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0f172a;
+          --text: #f8fafc;
+          --text-muted: #94a3b8;
+          --accent: #3b82f6;
+          --sidebar-bg: #1e293b;
+          --border: #334155;
+        }
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: var(--font-main);
+        background-color: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 4rem 2rem;
+      }
+
+      header {
+        margin-bottom: 4rem;
+      }
+
+      h1 {
+        font-family: var(--font-headings);
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+        letter-spacing: -0.02em;
+      }
+
+      .title {
+        font-size: 1.1rem;
+        color: var(--accent);
+        font-weight: 500;
+        margin-bottom: 1.5rem;
+      }
+
+      .social-links {
+        display: flex;
+        gap: 1.5rem;
+        margin-top: 1rem;
+      }
+
+      .social-links a {
+        color: var(--text-muted);
+        text-decoration: none;
+        font-size: 0.9rem;
+        font-weight: 500;
+        transition: color 0.2s ease;
+      }
+
+      .social-links a:hover {
+        color: var(--accent);
+      }
+
+      section {
+        margin-bottom: 3.5rem;
+      }
+
+      h2 {
+        font-family: var(--font-headings);
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+        border-bottom: 2px solid var(--border);
+        padding-bottom: 0.5rem;
+        display: inline-block;
+      }
+
+      p {
+        margin-bottom: 1.25rem;
+      }
+
+      .interest-list {
+        list-style: none;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+      }
+
+      .interest-item {
+        background-color: var(--sidebar-bg);
+        padding: 1rem;
+        border-radius: 8px;
+        font-size: 0.95rem;
+        border: 1px solid var(--border);
+      }
+
+      .publication {
+        margin-bottom: 1.5rem;
+        padding-left: 1rem;
+        border-left: 2px solid var(--border);
+      }
+
+      .pub-title {
+        font-weight: 600;
+        display: block;
+        margin-bottom: 0.25rem;
+      }
+
+      .pub-meta {
+        font-size: 0.9rem;
+        color: var(--text-muted);
+      }
+
+      .pub-link {
+        font-size: 0.85rem;
+        color: var(--accent);
+        text-decoration: none;
+        margin-left: 0.5rem;
+      }
+
+      .pub-link:hover {
+        text-decoration: underline;
+      }
+
+      footer {
+        margin-top: 6rem;
+        padding-top: 2rem;
+        border-top: 1px solid var(--border);
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        text-align: center;
+      }
+
+      @media (max-width: 600px) {
+        .container {
+          padding: 2rem 1.5rem;
+        }
+        h1 {
+          font-size: 2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Your Name</h1>
+        <p class="title">PhD Candidate in Research Area @ University Name</p>
+        <p>
+          I am a researcher exploring the intersection of Topic A and Topic B.
+          My work focuses on building sustainable and efficient systems for
+          future applications.
+        </p>
+
+        <div class="social-links">
+          <a href="mailto:email@example.edu">Email</a>
+          <a href="https://github.com/yourusername">GitHub</a>
+          <a href="https://scholar.google.com">Google Scholar</a>
+          <a href="https://linkedin.com/in/yourprofile">LinkedIn</a>
+        </div>
+      </header>
+
+      <section id="about">
+        <h2>About</h2>
+        <p>
+          Write a brief bio here. Describe your academic journey, your current
+          research goals, and any significant achievements. Keep it professional
+          but engaging.
+        </p>
+        <p>
+          I am particularly interested in how we can leverage Machine Learning
+          to solve complex societal challenges in real-world environments.
+        </p>
+      </section>
+
+      <section id="interests">
+        <h2>Research Interests</h2>
+        <div class="interest-list">
+          <div class="interest-item">Natural Language Processing</div>
+          <div class="interest-item">Human-Computer Interaction</div>
+          <div class="interest-item">Explainable AI</div>
+          <div class="interest-item">Sustainable Systems</div>
+        </div>
+      </section>
+
+      <section id="publications">
+        <h2>Selected Publications</h2>
+
+        <div class="publication">
+          <span class="pub-title"
+            >Deep Learning for Advanced Pattern Recognition</span
+          >
+          <span class="pub-meta"
+            ><b>Your Name</b>, Co-Author A, Co-Author B. <i>CVPR 2024</i></span
+          >
+          <a href="#" class="pub-link">[PDF]</a>
+        </div>
+
+        <div class="publication">
+          <span class="pub-title"
+            >A Comprehensive Survey of Graph Neural Networks</span
+          >
+          <span class="pub-meta"
+            >Co-Author C, <b>Your Name</b>.
+            <i>Nature Scientific Reports 2023</i></span
+          >
+          <a href="#" class="pub-link">[PDF]</a>
+          <a href="#" class="pub-link">[Code]</a>
+        </div>
+
+        <div class="publication">
+          <span class="pub-title"
+            >Optimizing Edge Inference for Low-Power Devices</span
+          >
+          <span class="pub-meta"
+            ><b>Your Name</b>. <i>IEEE Transactions on IoT 2022</i></span
+          >
+          <a href="#" class="pub-link">[PDF]</a>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>
+          I'm always open to collaborations or discussions about research. Feel
+          free to reach out via email or connect with me on social platforms.
+        </p>
+        <p><b>Office:</b> Building D, Room 402, University Campus</p>
+      </section>
+
+      <footer>
+        &copy;
+        <script>
+          document.write(new Date().getFullYear());
+        </script>
+        Your Name. Built with simple HTML/CSS.
+      </footer>
+    </div>
+  </body>
+</html>
